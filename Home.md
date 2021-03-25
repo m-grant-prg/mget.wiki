@@ -34,3 +34,8 @@ and check the result.
 If you now modify the contents of the request file you could:-
 Type 'mget'
 and it will use the saved values of source file and target directory.
+
+Blog
+----
+Occasionally useful blogs about my projects and development and packaging environments can be found at:
+https://swbitsnpieces.blogspot.com
