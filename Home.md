@@ -38,4 +38,4 @@ and it will use the saved values of source file and target directory.
 Blog
 ----
 Occasionally useful blogs about my projects and development and packaging environments can be found at:
-[https://techmiscellany.tech.blog/](https://techmiscellany.tech.blog/)
+[Tech Miscellany](https://techmiscellany.hashnode.dev)
